@@ -68,9 +68,11 @@ PR and issue templates. Link to them instead of duplicating them here.
 
 ## Commits and PRs
 
-- Recent commits and PR titles follow Conventional Commits (`feat:`, `fix:`,
-  `chore:`, `docs:`, `ci:`).
-- Apply the appropriate `semver:minor|patch` label to each PR.
+- Maintainers' PR titles follow Conventional Commits (`feat:`, `chore:`,
+  `docs:`, `ci:`), and squash merges keep the title as the commit message.
+- Apply a `semver:patch` or `semver:minor` label to each PR. The maintainers
+  guide also names `semver:major`, but the repo has no such label yet, so ask a
+  maintainer before opening a breaking change.
 - Open PRs using `.github/PULL_REQUEST_TEMPLATE.md`. For the full contribution
   and release process, see `.github/CONTRIBUTING.md` and
   `.github/maintainers_guide.md`.
