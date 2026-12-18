@@ -5,8 +5,9 @@ protocol (the rules for communication) between the Slack CLI and the Slack app
 SDKs. It is published as `@slack/protocols` on JSR and `deno_slack_protocols` on
 deno.land/x, and `deno-slack-hooks` uses it under the hood.
 
-`README.md` and `.github/` already cover usage, contributing, releases, and the
-PR and issue templates. Link to them instead of duplicating them here.
+`README.md` and `.github/` already cover what the library is for, running tests,
+contributing, releases, and the PR and issue templates. Link to them instead of
+duplicating them here.
 
 ## Writing style
 
