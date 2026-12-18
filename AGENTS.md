@@ -68,8 +68,9 @@ PR and issue templates. Link to them instead of duplicating them here.
 
 ## Commits and PRs
 
-- Maintainers' PR titles follow Conventional Commits (`feat:`, `chore:`,
-  `docs:`, `ci:`), and squash merges keep the title as the commit message.
+- Maintainers' PR titles since #9 follow Conventional Commits (`feat:`,
+  `chore:`, `docs:`, `ci:`), and squash merges keep the title as the commit
+  message.
 - Apply a `semver:patch` or `semver:minor` label to each PR. The maintainers
   guide also names `semver:major`, but the repo has no such label yet, so ask a
   maintainer before opening a breaking change.
